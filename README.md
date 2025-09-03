@@ -31,7 +31,7 @@ To get started with iChat on your local machine, follow these steps:
 ### Installation
 
 1. Clone the repo
-  `git clone https://github.com/Afshankhan15/iChat.git`
+ https://github.com/AKASH80047/ichat
   
 2. Install NPM packages
   `npm install`
